@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;650;800&family=Space+Grotesk:wght@400;550;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #030712; /* Rich interstellar background fallback */
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(17, 24, 48, 0.95) 0%, rgba(3, 7, 18, 1) 100%),
+    radial-gradient(circle at 100% 50%, rgba(30, 41, 59, 0.25) 0%, transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.003) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.003) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
+  color: #f3f4f6;
+  min-height: 100vh;
+}
+
+/* Custom premium scrollbar style */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(3, 7, 18, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1f2937;
+}
+
+/* 🧬 Elite Glassmorphic Card Engine */
+.blue-steel-card {
+  position: relative;
+  background: linear-gradient(135deg, rgba(17, 24, 39, 0.65) 0%, rgba(10, 15, 28, 0.85) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(16px);
+  box-shadow: 
+    0 10px 30px -10px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.04);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.blue-steel-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(99, 102, 241, 0.2) !important;
+  box-shadow: 
+    0 15px 40px -10px rgba(0, 0, 0, 0.85),
+    0 0 25px rgba(99, 102, 241, 0.03),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Subtle premium tab styles */
+.menu-tab-active {
+  position: relative;
+  background: linear-gradient(135deg, rgba(31, 41, 55, 0.8) 0%, rgba(17, 24, 39, 0.9) 100%);
+  color: #ffffff !important;
+  border-left: 2px solid #6366f1 !important;
+}
+
+/* 🎇 Constellation Dynamic Floating Overlay */
+.constellation-overlay {
+  background-image: 
+    radial-gradient(circle at 15% 20%, rgba(99, 102, 241, 0.05) 1.5px, transparent 1.5px),
+    radial-gradient(circle at 85% 15%, rgba(147, 197, 253, 0.05) 1.2px, transparent 1.2px),
+    radial-gradient(circle at 45% 75%, rgba(167, 139, 250, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 70% 55%, rgba(244, 63, 94, 0.03) 1.5px, transparent 1.5px),
+    radial-gradient(circle at 25% 45%, rgba(147, 197, 253, 0.04) 1.2px, transparent 1.2px);
+  background-size: 100% 100%;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.8;
+  z-index: 0;
+  animation: float-constellation 30s ease-in-out infinite alternate;
+}
+
+@keyframes float-constellation {
+  0% { transform: translateY(0) scale(1) rotate(0deg); }
+  50% { transform: translateY(-8px) scale(1.01) rotate(0.5deg); }
+  100% { transform: translateY(8px) scale(0.99) rotate(-0.5deg); }
+}
+
+/* Neon Glow Indicators */
+.neon-emerald {
+  color: #10b981 !important;
+  text-shadow: 0 0 6px rgba(16, 185, 129, 0.3);
+  border-color: rgba(16, 185, 129, 0.25) !important;
+  background-color: rgba(16, 185, 129, 0.06) !important;
+}
+
+.neon-amber {
+  color: #f59e0b !important;
+  text-shadow: 0 0 6px rgba(245, 158, 11, 0.3);
+  border-color: rgba(245, 158, 11, 0.25) !important;
+  background-color: rgba(245, 158, 11, 0.06) !important;
+}
+
+.neon-red {
+  color: #f43f5e !important;
+  text-shadow: 0 0 8px rgba(244, 63, 94, 0.4);
+  border-color: rgba(244, 63, 94, 0.3) !important;
+  background-color: rgba(244, 63, 94, 0.05) !important;
+}
+
+/* Interactive tactical glow effects for controls */
+.btn-hover-glow-blue:hover {
+  box-shadow: 
+    0 0 16px rgba(99, 102, 241, 0.45), 
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border-color: rgba(129, 140, 248, 0.6) !important;
+  background: #4f46e5 !important;
+}
+
+.btn-hover-glow-emerald:hover {
+  box-shadow: 
+    0 0 16px rgba(16, 185, 129, 0.45), 
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border-color: rgba(52, 211, 153, 0.6) !important;
+  background: #059669 !important;
+}
+
+.btn-hover-glow-red:hover {
+  box-shadow: 
+    0 0 16px rgba(244, 63, 94, 0.45), 
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border-color: rgba(251, 113, 133, 0.6) !important;
+  background: #e11d48 !important;
+}
+
+/* 🧪 Fluid Reactor pulse */
+.slime-gold-liquid {
+  background: radial-gradient(circle at 35% 35%, rgba(129, 140, 248, 0.95) 0%, rgba(99, 102, 241, 0.75) 50%, rgba(49, 46, 129, 0.9) 100%);
+  animation: liquid-pulse 10s ease-in-out infinite alternate;
+}
+
+@keyframes liquid-pulse {
+  0% { transform: scale(1) translate(0px, 0px) rotate(0deg); }
+  33% { transform: scale(1.05) translate(2px, -3px) rotate(2deg); border-radius: 40% 60% 45% 55% / 45% 50% 50% 55%; }
+  66% { transform: scale(0.97) translate(-2px, 2px) rotate(-1deg); border-radius: 55% 45% 50% 50% / 50% 50% 45% 55%; }
+  100% { transform: scale(1.01) translate(0px, 0px) rotate(0deg); }
+}

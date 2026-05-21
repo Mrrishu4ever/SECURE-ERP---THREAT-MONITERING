@@ -1,0 +1,8 @@
+{
+  "name": "Secure ERP & Threat Monitoring",
+  "description": "An enterprise-grade, SAP & SOC inspired ERP + cybersecurity platform featuring warehouse GRN management, brute force monitoring, and server-side Gemini threat analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
